@@ -38,9 +38,9 @@
     Desde los sábados a las 12 PM hasta los lunes a las 8 AM, tomamos un descanso. Durante este tiempo, no responderemos dudas para que todos, ayudantes y alumnos, puedan relajarse. Lo mismo para los feriados. Las discussions creadas durante este período recibirán respuesta después del descanso.
 
 Por último, te dejamos un template que tienes que usar en la discussion. En caso de no usarlo, no será respondida la duda. 
--- Template --
+## Template
 
-## Prerrequisitos
+### Prerrequisitos
 
 (Marcar colocando una X entre los corchetes los ítems que ya hiciste, así: "[X]")
 
@@ -49,11 +49,11 @@ Por último, te dejamos un template que tienes que usar en la discussion. En cas
 - [ ] Mi duda no se trata de un tema administrativo o personal. En caso de ser así, me debo contactar a mi profe, a Bienestar o al correo del curso con el asunto [IIC2333-SX-Bienestar]. En donde, X es el número de la sección es importante que al contactar entregues toda la información relevante. 
 - [ ] Voy a utilizar un título descriptivo y completaré correctamente esta plantilla.
 
-## Duda
+### Duda
 
 [Detalla tu duda de manera descriptiva. Puedes especificar partes del enunciado.]
 
--- Fin de Template --
+---
 
-¡Gracias por seguir estas reglas y hacer de este foro un lugar útil para todos!
+¡Gracias por seguir estas reglas y hacer de este foro un lugar útil para todas/os!🚀
 
