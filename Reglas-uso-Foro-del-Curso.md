@@ -2,8 +2,6 @@
 
 ¡Bienvenidos al foro! Este es el lugar para compartir tus dudas 🤔 y para publicar información relevante sobre el curso. Para mantener el foro útil y organizado, por favor sigue estas reglas 🥰
 
-### Reglas del Foro 📏
-
 1. **Busca antes de preguntar** 🔍  
    Antes de abrir una nueva discussion, echa un vistazo para ver si tu pregunta ya ha sido respondida. Si tu pregunta ya existe, será cerrada sin respuesta. ProTip: Usa el buscador 👀
 
